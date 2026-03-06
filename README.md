@@ -9,22 +9,13 @@ A web application for searching and exploring genetic variants.
 
 However, you can set up the frontend and backend by hand without Docker if you are familiar with installing and building with python & npm (not covered in this readme).
 
-
 ### Build and launch the application
 
 In a terminal window:
 
 - First `cd` to the top project directory. The server code is in the `backend` directory and the client in the `frontend` directory.
 - Build the backend and frontend docker images with `docker compose build`
-- Start the app with `docker compose up`
-
-If you're interested in picking up Kafka tasks, please use https://github.com/confluentinc/cp-all-in-one
-#### example
-```shell
-$ curl --silent --output docker-compose-with-kafka.yml https://raw.githubusercontent.com/confluentinc/cp-all-in-one/6.2.0-post/cp-all-in-one/docker-compose.yml
-$ docker compose -f docker-compose-with-kafka.yml up
-```
-should get you set up with local `kafka` stack. 
+- Start the apps with `docker compose up`
 
 ### Verify the application is running
 
